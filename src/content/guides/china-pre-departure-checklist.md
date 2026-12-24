@@ -106,6 +106,8 @@ Install and activate the eSIM or roaming plan early enough to fix an error at ho
 - train and attraction confirmations;
 - the map around your arrival terminal and hotel.
 
+If you already have an outpatient appointment, save its confirmation, the exact campus and department, and the hospital’s check-in instructions in the same offline pack. Keep the Chinese campus address with the English name. For a visit you still need to arrange, start with the hospital’s appointment page. The [Beijing municipal guide](https://english.beijing.gov.cn/quickguideservices/medicalguide/step/202312/t20231220_3505652.html) shows how the city’s English booking channel works, and [ChinaCareCatalog](https://chinacarecatalog.com/) indexes hospital-specific appointment routes and sources across cities.
+
 Do not make airport Wi-Fi your only plan. Login methods vary, and a Wi-Fi connection does not guarantee that every service you normally use will be reachable. The [internet guide](/guides/internet-esim-vpn-blocked-apps/) explains the roaming-versus-local-data tradeoff.
 
 ### Install only the execution tools you can identify
